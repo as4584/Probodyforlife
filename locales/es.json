@@ -1,0 +1,137 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "shop": "Tienda",
+    "training": "Entrenamiento",
+    "about": "Acerca de",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "SUPLEMENTOS DE ALTO RENDIMIENTO",
+    "subtitle": "35 Años Transformando Rendimiento Deportivo.",
+    "cta_shop": "VER TIENDA",
+    "cta_ai": "ENCONTRAR MI STACK"
+  },
+  "trust": {
+    "years": "35+ Años de Experiencia",
+    "locations": "USA y Colombia",
+    "sourcing": "Fuentes de Élite",
+    "athletes": "Probado por Atletas"
+  },
+  "shop": {
+    "title": "TIENDA COMPLETA",
+    "filters": "Filtrar Productos",
+    "goal": "Objetivo",
+    "category": "Categoría",
+    "cta": "Pedir por WhatsApp",
+    "all": "Todos los Productos",
+    "protein": "Proteína",
+    "preworkout": "Pre-Entrenamiento",
+    "fatburner": "Quemador de Grasa",
+    "recovery": "Recuperación",
+    "equipment": "Equipos",
+    "accessories": "Accesorios",
+    "goals": {
+      "muscle": "Ganar Músculo",
+      "fat": "Perder Grasa",
+      "performance": "Rendimiento",
+      "recovery": "Recuperación",
+      "health": "Salud General"
+    }
+  },
+  "chat": {
+    "trigger": "Encontrar Mi Stack",
+    "welcome": "Bienvenido. Te ayudaré a encontrar el suplemento ideal en menos de 60 segundos.",
+    "step_label": "Paso {step} de {total}",
+    "building": "Creando tu plan de rendimiento…",
+    "questions": {
+      "goal": "¿Cuál es tu objetivo principal ahora mismo?",
+      "frequency": "¿Con qué frecuencia entrenas?",
+      "experience": "¿Cuánto tiempo llevas entrenando?",
+      "challenge": "¿Qué frena más tu progreso?",
+      "supplements": "¿Has usado suplementos antes?",
+      "timeline": "¿Cuándo quieres ver resultados visibles?",
+      "trainer": "¿Te gustaría orientación de un entrenador con 35+ años de experiencia?",
+      "budget": "¿Qué opción se adapta mejor a ti?"
+    },
+    "options": {
+      "goal": ["Perder Grasa", "Ganar Músculo", "Mejorar Rendimiento", "Recuperación", "Salud General"],
+      "frequency": ["0–1 días", "2–3 días", "4–5 días", "Nivel atleta"],
+      "experience": ["Principiante", "1–3 años", "3+ años", "Competitivo"],
+      "challenge": ["Dificultad para perder grasa", "Poca energía", "Meseta en ganancia muscular", "Problemas de recuperación"],
+      "supplements": ["No", "Básicos", "Stacks avanzados"],
+      "timeline": ["30 días", "60 días", "90+ días"],
+      "trainer": ["Sí", "Tal vez", "No"],
+      "budget": ["Esencial", "Rendimiento", "Élite"]
+    },
+    "result_title": "Tu {name}",
+    "result_intro": "Basado en tu nivel de entrenamiento y objetivos, este protocolo ha sido utilizado por atletas que han entrenado con Pro Body For Life durante más de 35 años.",
+    "cta_buy": "Pedir por WhatsApp",
+    "cta_save": "Guardar Mi Plan",
+    "lead_title": "¿Enviamos este plan a tu teléfono?",
+    "lead_name": "Nombre",
+    "lead_phone": "Teléfono",
+    "lead_email": "Correo",
+    "lead_submit": "Enviar Mi Plan"
+  },
+  "training": {
+    "title": "ENTRENAMIENTO PERSONAL",
+    "subtitle": "Entrena con un campeón. 35+ años de coaching élite.",
+    "bio_title": "William Zamot",
+    "bio_subtitle": "Entrenador Certificado • Nutricionista • Especialista en Suplementos",
+    "bio_text": "Con más de 35 años de experiencia en culturismo competitivo y entrenamiento en USA y Colombia, William ha ayudado a cientos de atletas a alcanzar su máximo rendimiento. Sus protocolos están basados en fisiología real, suplementación de élite y disciplina absoluta.",
+    "packages_title": "PAQUETES DE ENTRENAMIENTO",
+    "cta": "Reservar Sesión por WhatsApp",
+    "packages": [
+      {
+        "name": "Fundamentos",
+        "desc": "Plan de entrenamiento personalizado + protocolo de suplementos para principiantes.",
+        "tag": "Más Popular"
+      },
+      {
+        "name": "Rendimiento",
+        "desc": "Programación avanzada, estrategia nutricional y seguimiento semanal.",
+        "tag": "Mejor Valor"
+      },
+      {
+        "name": "Élite",
+        "desc": "Coaching 1 a 1 con revisiones semanales en video y stack completo de suplementos.",
+        "tag": "Resultados Garantizados"
+      }
+    ]
+  },
+  "about": {
+    "title": "SOBRE WILLIAM",
+    "subtitle": "35 años. Dos países. Una misión.",
+    "story": "William Zamot comenzó a competir en culturismo a finales de los años 80, ganando reconocimiento en escenarios de Colombia y Estados Unidos. A lo largo de tres décadas, construyó Pro Body For Life como más que una tienda de suplementos — se convirtió en un sistema de rendimiento de confianza utilizado por atletas serios, aficionados al gym y competidores primerizos.",
+    "gallery_title": "EN EL ESCENARIO",
+    "stats": [
+      { "value": "35+", "label": "Años Compitiendo" },
+      { "value": "2", "label": "Países" },
+      { "value": "500+", "label": "Atletas Entrenados" }
+    ]
+  },
+  "contact": {
+    "title": "CONTACTO",
+    "usa": "USA",
+    "colombia": "Colombia",
+    "email": "Correo",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "tagline": "Suplementos de Calidad Campeona. Resultados Reales.",
+    "rights": "© 2026 Pro Body For Life. Todos los derechos reservados."
+  },
+  "demo_end": {
+    "badge": "FIN DEL DEMO",
+    "title": "Imagina Esto en Vivo en Tu Tienda.",
+    "subtitle": "Un código QR. Un teléfono. Una venta cerrada en menos de 90 segundos.",
+    "points": [
+      "Consultor de IA bilingüe, siempre activo",
+      "Stack de suplementos personalizado en < 60 segundos",
+      "Conversión por WhatsApp sin necesidad de un solo DM",
+      "Analítica completa de cada interacción con el cliente"
+    ],
+    "cta": "Construyamos la Versión Real"
+  }
+}

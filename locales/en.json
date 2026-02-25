@@ -1,0 +1,137 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "training": "Training",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "CHAMPION-GRADE SUPPLEMENTS",
+    "subtitle": "Fuel Your Journey with Champion-Grade Essentials.",
+    "cta_shop": "SHOP NOW",
+    "cta_ai": "FIND MY STACK"
+  },
+  "trust": {
+    "years": "35+ Years of Experience",
+    "locations": "USA & Colombia",
+    "sourcing": "Elite Sourcing",
+    "athletes": "Athlete Proven"
+  },
+  "shop": {
+    "title": "SHOP ALL",
+    "filters": "Filter Products",
+    "goal": "Goal",
+    "category": "Category",
+    "cta": "Order on WhatsApp",
+    "all": "All Products",
+    "protein": "Protein",
+    "preworkout": "Pre-Workout",
+    "fatburner": "Fat Burner",
+    "recovery": "Recovery",
+    "equipment": "Equipment",
+    "accessories": "Accessories",
+    "goals": {
+      "muscle": "Build Muscle",
+      "fat": "Lose Fat",
+      "performance": "Performance",
+      "recovery": "Recovery",
+      "health": "General Health"
+    }
+  },
+  "chat": {
+    "trigger": "Find My Stack",
+    "welcome": "Welcome. I'll help you find the right supplements in under 60 seconds.",
+    "step_label": "Step {step} of {total}",
+    "building": "Building your performance plan…",
+    "questions": {
+      "goal": "What's your main fitness goal right now?",
+      "frequency": "How often do you train?",
+      "experience": "How long have you been training?",
+      "challenge": "What slows your progress the most?",
+      "supplements": "Have you used supplements before?",
+      "timeline": "When do you want visible results?",
+      "trainer": "Would you like guidance from a trainer with 35+ years of experience?",
+      "budget": "Which approach fits you best?"
+    },
+    "options": {
+      "goal": ["Lose Body Fat", "Gain Muscle", "Improve Performance", "Recovery", "General Health"],
+      "frequency": ["0–1 days", "2–3 days", "4–5 days", "Athlete level"],
+      "experience": ["Beginner", "1–3 years", "3+ years", "Competitive"],
+      "challenge": ["Fat loss difficulty", "Low energy", "Muscle gain plateau", "Recovery problems"],
+      "supplements": ["No", "Basic", "Advanced stacks"],
+      "timeline": ["30 days", "60 days", "90+ days"],
+      "trainer": ["Yes", "Maybe", "No"],
+      "budget": ["Essential", "Performance", "Elite"]
+    },
+    "result_title": "Your {name}",
+    "result_intro": "Based on your training level and goals, this protocol is trusted by athletes who have trained with Pro Body For Life for 35+ years.",
+    "cta_buy": "Order on WhatsApp",
+    "cta_save": "Save My Plan",
+    "lead_title": "Send this plan to your phone?",
+    "lead_name": "Name",
+    "lead_phone": "Phone",
+    "lead_email": "Email",
+    "lead_submit": "Send My Plan"
+  },
+  "training": {
+    "title": "PERSONAL TRAINING",
+    "subtitle": "Train with a champion. 35+ years of elite coaching.",
+    "bio_title": "William Zamot",
+    "bio_subtitle": "Certified Trainer • Nutritionist • Supplement Specialist",
+    "bio_text": "With over 35 years of competitive bodybuilding and coaching experience across the USA and Colombia, William has helped hundreds of athletes reach peak performance. His protocols are built around real physiology, elite supplementation, and relentless discipline.",
+    "packages_title": "TRAINING PACKAGES",
+    "cta": "Book a Session on WhatsApp",
+    "packages": [
+      {
+        "name": "Foundation",
+        "desc": "Customized training plan + supplement protocol for beginners.",
+        "tag": "Most Popular"
+      },
+      {
+        "name": "Performance",
+        "desc": "Advanced programming, nutrition strategy, and weekly check-ins.",
+        "tag": "Best Value"
+      },
+      {
+        "name": "Elite",
+        "desc": "1-on-1 coaching with weekly video reviews and full supplement stack.",
+        "tag": "Results Guaranteed"
+      }
+    ]
+  },
+  "about": {
+    "title": "ABOUT WILLIAM",
+    "subtitle": "35 years. Two countries. One mission.",
+    "story": "William Zamot started competing in bodybuilding in the late 1980s, earning recognition across stages in both Colombia and the United States. Over three decades, he built Pro Body For Life into more than just a supplement store — it became a trusted performance system used by serious athletes, gym-goers, and first-time competitors alike.",
+    "gallery_title": "ON THE STAGE",
+    "stats": [
+      { "value": "35+", "label": "Years Competing" },
+      { "value": "2", "label": "Countries" },
+      { "value": "500+", "label": "Athletes Coached" }
+    ]
+  },
+  "contact": {
+    "title": "CONTACT",
+    "usa": "USA",
+    "colombia": "Colombia",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "tagline": "Champion-Grade Supplements. Real Results.",
+    "rights": "© 2026 Pro Body For Life. All rights reserved."
+  },
+  "demo_end": {
+    "badge": "END OF DEMO",
+    "title": "Imagine This Live on Your Store.",
+    "subtitle": "A QR code. A phone. A sale closed in under 90 seconds.",
+    "points": [
+      "Bilingual AI consultant, always on",
+      "Personalized supplement stack in < 60 seconds",
+      "WhatsApp conversion without a single DM needed",
+      "Full analytics on every customer interaction"
+    ],
+    "cta": "Let's Build the Real Version"
+  }
+}
