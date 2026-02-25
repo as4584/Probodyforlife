@@ -38,9 +38,9 @@ export default function Navbar({ lang, nav }: NavbarProps) {
           <Image
             src="/images/logo.png"
             alt="Pro Body For Life"
-            width={120}
-            height={101}
-            className="h-12 w-auto object-contain"
+            width={190}
+            height={160}
+            className="h-20 w-auto object-contain"
           />
         </Link>
 

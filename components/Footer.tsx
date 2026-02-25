@@ -17,9 +17,9 @@ export default function Footer({ lang, footer, nav }: FooterProps) {
             <Image
               src="/images/logo.png"
               alt="Pro Body For Life"
-              width={140}
-              height={118}
-              className="h-16 w-auto object-contain mb-4"
+              width={220}
+              height={185}
+              className="h-24 w-auto object-contain mb-4"
             />
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
               {footer.tagline}
