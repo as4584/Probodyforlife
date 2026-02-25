@@ -36,11 +36,11 @@ export default function Navbar({ lang, nav }: NavbarProps) {
         {/* Logo */}
         <Link href={`/${lang}`} className="flex items-center">
           <Image
-            src="/images/logo.webp"
+            src="/images/logo.png"
             alt="Pro Body For Life"
-            width={80}
-            height={53}
-            className="h-10 w-auto object-contain"
+            width={120}
+            height={101}
+            className="h-12 w-auto object-contain"
           />
         </Link>
 

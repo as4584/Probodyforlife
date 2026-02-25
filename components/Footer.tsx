@@ -15,11 +15,11 @@ export default function Footer({ lang, footer, nav }: FooterProps) {
           {/* Brand */}
           <div className="md:col-span-2">
             <Image
-              src="/images/logo.webp"
+              src="/images/logo.png"
               alt="Pro Body For Life"
-              width={100}
-              height={66}
-              className="h-12 w-auto object-contain mb-4"
+              width={140}
+              height={118}
+              className="h-16 w-auto object-contain mb-4"
             />
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
               {footer.tagline}
